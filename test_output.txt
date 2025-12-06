@@ -1,0 +1,149 @@
+------------------------------------------------
+ 1. COMPILING
+------------------------------------------------
+[1 of 3] Compiling BlackjackLogic   ( src/BlackjackLogic.hs, src/BlackjackLogic.o )
+[2 of 3] Compiling Main             ( src/Main.hs, src/Main.o )
+[3 of 3] Linking blackjack_game
+[2 of 3] Compiling Main             ( tests/TestRunner.hs, tests/TestRunner.o )
+[3 of 3] Linking unit_tests
+------------------------------------------------
+ 2. RUNNING 50 UNIT TESTS
+------------------------------------------------
+==========================================
+ EXECUTING 50+ ROBUST TEST CASES
+==========================================
+[PASS 1] Two is 2
+[PASS 2] Three is 3
+[PASS 3] Four is 4
+[PASS 4] Five is 5
+[PASS 5] Six is 6
+[PASS 6] Seven is 7
+[PASS 7] Eight is 8
+[PASS 8] Nine is 9
+[PASS 9] Ten is 10
+[PASS 10] Jack is 10
+[PASS 11] Queen is 10
+[PASS 12] King is 10
+[PASS 13] Ace is 11
+[PASS 14] Ten of Hearts
+[PASS 15] Ace of Spades
+[PASS 16] Two of Diamonds
+[PASS 17] King of Clubs
+[PASS 18] Hand: 5
+[PASS 19] Hand: 20
+[PASS 20] Soft: 16
+[PASS 21] Hard: 16
+[PASS 22] Two Aces
+[PASS 23] Three Aces
+[PASS 24] Four Aces
+[PASS 25] 4 Aces + K
+[PASS 26] A-9-A (21)
+[PASS 27] Bust 30
+[PASS 28] Empty Hand
+[PASS 29] Four Twos
+[PASS 30] AI: Hit on 15
+[PASS 31] AI: Hit on 16
+[PASS 32] AI: Stand on 17
+[PASS 33] AI: Stand on 18
+[PASS 34] AI: Stand Soft 17
+[PASS 35] Player Bust
+[PASS 36] Dealer Bust
+[PASS 37] Push 20
+[PASS 38] Push 21
+[PASS 39] Player Win 20vs19
+[PASS 40] Player Win BJvs20
+[PASS 41] Dealer Win 19vs20
+[PASS 42] Dealer Win 18vs19
+[PASS 43] Player Win 21vs17
+[PASS 44] Dealer Win BustvsBust
+[PASS 45] Deck Size 52
+[PASS 46] Deck First 2H
+[PASS 47] Deck Last AS
+[PASS 48] Shuffle Preserves Size
+[PASS 49] Shuffle Deterministic
+[PASS 50] Shuffle Variance
+==========================================
+ SUCCESS: ALL 50 TESTS PASSED
+==========================================
+------------------------------------------------
+ 3. RUNNING INTEGRATION TESTS (5 SCENARIOS)
+------------------------------------------------
+Starting Game with Seed: 42
+Player's hand: 5S 3D (value: 8)
+Dealer's visible card: 4C
+Would you like to (h)it or (s)tand?
+Player stands.
+Dealer reveals hidden card: QS
+Dealer hits and receives: QD
+Player Final's hand: 5S 3D (value: 8)
+Dealer Final's hand: QS 4C QD (value: 24)
+Dealer busts! Player wins!
+[PASS] Scenario 1: Immediate Stand
+Starting Game with Seed: 42
+Player's hand: 5S 3D (value: 8)
+Dealer's visible card: 4C
+Would you like to (h)it or (s)tand?
+Player hits and receives: QD
+Player's hand: 5S 3D QD (value: 18)
+Dealer's visible card: 4C
+Would you like to (h)it or (s)tand?
+Player stands.
+Dealer reveals hidden card: QS
+Dealer hits and receives: 7S
+Player Final's hand: 5S 3D QD (value: 18)
+Dealer Final's hand: QS 4C 7S (value: 21)
+Dealer wins!
+[PASS] Scenario 2: Hit then Stand
+Starting Game with Seed: 999
+Player's hand: KH 7C (value: 17)
+Dealer's visible card: 6S
+Would you like to (h)it or (s)tand?
+Player hits and receives: AC
+Player's hand: KH 7C AC (value: 18)
+Dealer's visible card: 6S
+Would you like to (h)it or (s)tand?
+Player hits and receives: 2S
+Player's hand: KH 7C AC 2S (value: 20)
+Dealer's visible card: 6S
+Would you like to (h)it or (s)tand?
+Player hits and receives: 10C
+Player's hand: KH 7C AC 2S 10C (value: 30)
+Player busts! Dealer wins.
+[PASS] Scenario 3: Player Bust Logic
+Starting Game with Seed: 42
+Player's hand: 5S 3D (value: 8)
+Dealer's visible card: 4C
+Would you like to (h)it or (s)tand?
+Player hits and receives: QD
+Player's hand: 5S 3D QD (value: 18)
+Dealer's visible card: 4C
+Would you like to (h)it or (s)tand?
+Player stands.
+Dealer reveals hidden card: QS
+Dealer hits and receives: 7S
+Player Final's hand: 5S 3D QD (value: 18)
+Dealer Final's hand: QS 4C 7S (value: 21)
+Dealer wins!
+[PASS] Scenario 4: Uppercase Inputs (H/S)
+Starting Game with Seed: 42
+Player's hand: 5S 3D (value: 8)
+Dealer's visible card: 4C
+Would you like to (h)it or (s)tand?
+Invalid input.
+Player's hand: 5S 3D (value: 8)
+Dealer's visible card: 4C
+Would you like to (h)it or (s)tand?
+Invalid input.
+Player's hand: 5S 3D (value: 8)
+Dealer's visible card: 4C
+Would you like to (h)it or (s)tand?
+Player stands.
+Dealer reveals hidden card: QS
+Dealer hits and receives: QD
+Player Final's hand: 5S 3D (value: 8)
+Dealer Final's hand: QS 4C QD (value: 24)
+Dealer busts! Player wins!
+[PASS] Scenario 5: Bad Input Handling
+------------------------------------------------
+ALL SYSTEMS NOMINAL. OUTPUT SAVED TO test_output.txt
+------------------------------------------------
